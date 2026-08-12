@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "modularkit",
+  "version": "${version}",
+  "name": "ModularKit",
+  "description": "Base modular para herramientas de utilidad y personalizacion del cliente: sistema de modulos, ajustes persistentes en JSON y GUI de paneles.",
+  "authors": [
+    "patr011"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.modularkit.ModularKitClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "modularkit.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "fabric-api": "*",
+    "minecraft": "~26.2",
+    "java": ">=21"
+  }
+}

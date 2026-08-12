@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.modularkit.mixins",
+  "compatibilityLevel": "JAVA_21",
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "client": [
+    "MinecraftClientMixin",
+    "KeyboardMixin",
+    "MouseMixin",
+    "GameRendererMixin",
+    "SimpleOptionMixin"
+  ]
+}
